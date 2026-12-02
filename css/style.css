@@ -154,6 +154,11 @@ input, textarea {
   max-width: 480px;
 }
 
+input[type="radio"], input[type="checkbox"] {
+  display: inline-block;
+  width: auto;
+}
+
 button[type="submit"] {
   display: block;
   margin-top: 2rem;
